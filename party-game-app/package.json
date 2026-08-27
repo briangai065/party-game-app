@@ -1,0 +1,13 @@
+{
+  "name": "multiplayer-party-game",
+  "version": "1.0.0",
+  "description": "多人即時房間連線遊戲系統",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
